@@ -1,0 +1,9 @@
+bin/
+*.exe
+*.test
+*.out
+coverage.txt
+.env
+.DS_Store
+gen/
+.vscode/
